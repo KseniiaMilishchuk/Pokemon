@@ -15,6 +15,7 @@ A responsive landing page built to practice modern layout techniques, clean sema
 ## Technologies Used
 - HTML5
 - CSS3
+- JavaScript
 - Git & GitHub Pages
 
 ## Getting Started
